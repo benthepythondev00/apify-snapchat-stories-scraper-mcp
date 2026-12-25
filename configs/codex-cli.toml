@@ -1,0 +1,6 @@
+[mcp_servers.apify-snapchat-stories-scraper]
+command = "node"
+args = ["/ABSOLUTE/PATH/TO/apify-snapchat-stories-scraper-mcp/src/server.mjs"]
+
+[mcp_servers.apify-snapchat-stories-scraper.env]
+APIFY_TOKEN = "YOUR_APIFY_TOKEN"

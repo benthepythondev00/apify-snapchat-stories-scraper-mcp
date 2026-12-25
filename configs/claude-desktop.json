@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "apify-snapchat-stories-scraper": {
+      "command": "node",
+      "args": ["/ABSOLUTE/PATH/TO/apify-snapchat-stories-scraper-mcp/src/server.mjs"],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

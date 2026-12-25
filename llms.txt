@@ -1,0 +1,26 @@
+# Snapchat Stories Scraper MCP Wrapper Kit for Apify
+
+> Zero-dependency MIT-licensed Node.js and Python MCP stdio server for Snapchat Stories Scraper - Active Stories and Highlights on Apify. Extracts active public Snapchat stories and durable curated profile highlights with 39 structured fields per snap including direct media_url, preview_url, source_type, story_title, snap_index, published_at, attachment_url, transcript_url, and creator metadata without a Snapchat login, browser, or proxy pool.
+
+## Core Resources
+- [README](https://github.com/benthepythondev00/apify-snapchat-stories-scraper-mcp/blob/main/README.md): Overview, tool catalog, client configs, live sample output, and Apify pay-per-event pricing.
+- [Node.js MCP Server](https://github.com/benthepythondev00/apify-snapchat-stories-scraper-mcp/blob/main/src/server.mjs): Zero-dependency Node.js >= 18 stdio JSON-RPC 2.0 MCP server.
+- [Python MCP Server](https://github.com/benthepythondev00/apify-snapchat-stories-scraper-mcp/blob/main/python/snapchat_stories_apify_mcp.py): Zero-dependency Python >= 3.10 stdio JSON-RPC 2.0 MCP server.
+- [Live Sample Output](https://github.com/benthepythondev00/apify-snapchat-stories-scraper-mcp/blob/main/examples/live-sample-snaps.json): Verified live Apify dataset output from run yEecENQbghoceCYiA (dataset SRmtujM90SuASS5sa, 3 NASA highlight snaps).
+- [Official MCP Registry Manifest](https://github.com/benthepythondev00/apify-snapchat-stories-scraper-mcp/blob/main/server.json): server.json schema 2025-12-11.
+- [Apify Actor Page](https://apify.com/benthepythondev/snapchat-stories-scraper): Actor documentation, input schema, and pay-per-event pricing.
+- [Companion n8n and Make Templates](https://github.com/benthepythondev00/apify-snapchat-stories-scraper-n8n-make-templates): Ready-to-import n8n workflows and Make.com blueprints.
+
+## MCP Tools
+- `get_snapchat_stories`: Fetch active public stories and/or curated profile highlights for up to 50 usernames, @handles, or snapchat.com profile URLs with all 39 structured fields.
+- `get_active_snapchat_stories`: Fetch only currently live public story snaps (source_type: active_story) sorted newest first by published_at.
+- `get_snapchat_highlights`: Fetch durable curated profile highlights (source_type: curated_highlight) with optional storyTitleQuery and mediaType filters.
+- `summarize_creator_stories`: Aggregate per-creator snap counts, active vs highlight split, video vs image counts, highlight titles, subscriber count, and newest published_at.
+
+## Key Facts
+- Actor URL: https://apify.com/benthepythondev/snapchat-stories-scraper
+- Hosted Apify MCP: https://mcp.apify.com/?actors=benthepythondev/snapchat-stories-scraper
+- REST Endpoint: POST https://api.apify.com/v2/acts/benthepythondev~snapchat-stories-scraper/run-sync-get-dataset-items?clean=true&format=json
+- Authentication: Authorization: Bearer <APIFY_TOKEN>
+- License: MIT
+- Last verified: 2026-12-25

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/snapchat-stories-scraper",
+  "title": "Snapchat Stories Scraper - Active Stories and Highlights",
+  "description": "Extract active public Snapchat stories and curated profile highlights with direct media URLs, previews, timestamps, and creator metadata via Apify.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-snapchat-stories-scraper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/benthepythondev/snapchat-stories-scraper",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?actors=benthepythondev/snapchat-stories-scraper",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token, for example 'Bearer <apify-api-token>'",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

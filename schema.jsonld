@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Snapchat Stories Scraper MCP Wrapper Kit for Apify",
+      "description": "MIT-licensed zero-dependency Node.js and Python MCP stdio server for Snapchat Stories Scraper - Active Stories and Highlights on Apify.",
+      "codeRepository": "https://github.com/benthepythondev00/apify-snapchat-stories-scraper-mcp",
+      "license": "https://opensource.org/licenses/MIT",
+      "programmingLanguage": [
+        "JavaScript",
+        "Python"
+      ],
+      "runtimePlatform": [
+        "Node.js >= 18",
+        "Python >= 3.10"
+      ],
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "author": {
+        "@type": "Person",
+        "name": "benthepythondev00",
+        "url": "https://github.com/benthepythondev00"
+      },
+      "about": {
+        "@type": "SoftwareApplication",
+        "name": "Snapchat Stories Scraper - Active Stories and Highlights",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Cloud",
+        "url": "https://apify.com/benthepythondev/snapchat-stories-scraper",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Apify Free Plan (Pay per Event)",
+            "price": "0.002",
+            "priceCurrency": "USD",
+            "description": "$0.002 per saved snap ($2.00 per 1,000 snaps) plus $0.00005 per run start on Apify Free plan."
+          },
+          {
+            "@type": "Offer",
+            "name": "Apify Bronze Plan (Pay per Event)",
+            "price": "0.0018",
+            "priceCurrency": "USD",
+            "description": "$0.0018 per saved snap ($1.80 per 1,000 snaps) plus $0.000045 per run start on Apify Bronze plan."
+          },
+          {
+            "@type": "Offer",
+            "name": "Apify Silver Plan (Pay per Event)",
+            "price": "0.0017",
+            "priceCurrency": "USD",
+            "description": "$0.0017 per saved snap ($1.70 per 1,000 snaps) plus $0.0000425 per run start on Apify Silver plan."
+          },
+          {
+            "@type": "Offer",
+            "name": "Apify Gold Plan (Pay per Event)",
+            "price": "0.0016",
+            "priceCurrency": "USD",
+            "description": "$0.0016 per saved snap ($1.60 per 1,000 snaps) plus $0.00004 per run start on Apify Gold plan."
+          },
+          {
+            "@type": "Offer",
+            "name": "Apify Platinum Plan (Pay per Event)",
+            "price": "0.0016",
+            "priceCurrency": "USD",
+            "description": "$0.0016 per saved snap ($1.60 per 1,000 snaps) plus $0.00004 per run start on Apify Platinum plan."
+          },
+          {
+            "@type": "Offer",
+            "name": "Apify Diamond Plan (Pay per Event)",
+            "price": "0.0016",
+            "priceCurrency": "USD",
+            "description": "$0.0016 per saved snap ($1.60 per 1,000 snaps) plus $0.00004 per run start on Apify Diamond plan."
+          }
+        ]
+      }
+    }
+  ]
+}
